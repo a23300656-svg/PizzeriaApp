@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_crema"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <include layout="@layout/toolbar" />
+
+        <!-- Encabezado curvo rojo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_rojo"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingBottom="22dp">
+
+            <TextView
+                android:id="@+id/tvSaludoUsuario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¡Arma tu Pizza!"
+                android:textColor="@color/blanco_tarjeta"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/verde_promo"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="12dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="20% OFF en Familiar"
+                            android:textColor="@color/blanco_tarjeta"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Registra pedidos con entrega programada"
+                            android:textColor="#D8F3DC"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:contentDescription="Pizza"
+                        android:src="@drawable/pizza_pepperoni" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+        <!-- Formulario con los 10 campos requeridos -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Campo 1: Cliente -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="1. Nombre del Cliente"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etCliente"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:hint="Ej. Carlos Mendoza"
+                android:inputType="textPersonName"
+                android:paddingHorizontal="16dp" />
+
+            <!-- Campo 2: Teléfono -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="2. Teléfono de Contacto (10 dígitos)"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etTelefono"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:hint="Ej. 3312345678"
+                android:inputType="phone"
+                android:maxLength="10"
+                android:paddingHorizontal="16dp" />
+
+            <!-- Campo 3: Dirección -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="3. Dirección de Entrega"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etDireccion"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:hint="Calle, número y colonia"
+                android:inputType="textPostalAddress"
+                android:paddingHorizontal="16dp" />
+
+            <!-- Campo 4: Spinner 1 (Especialidad) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="4. Especialidad de Pizza"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spSabor"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:paddingHorizontal="12dp" />
+
+            <!-- Campo 5: Spinner 2 (Tipo de Masa) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="5. Tipo de Masa / Orilla"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spMasa"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_input_crema"
+                android:paddingHorizontal="12dp" />
+
+            <!-- Campo 6: Tamaño Circular -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="6. Tamaño de la Pizza"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rgTamano"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rbChica"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_circulo_tamano"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="10&quot;\n$120"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/rbMediana"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_circulo_tamano"
+                    android:button="@null"
+                    android:checked="true"
+                    android:gravity="center"
+                    android:text="12&quot;\n$160"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/rbFamiliar"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_circulo_tamano"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="14&quot;\n$210"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </RadioGroup>
+
+            <!-- Campo 7: Ingredientes Extra / Notas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="7. Ingredientes Extra / Notas"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etExtras"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:hint="Ej. Extra queso, sin cebolla"
+                android:inputType="text"
+                android:paddingHorizontal="16dp" />
+
+            <!-- Campos 8 y 9: Fecha y Hora con Selectores -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="8. Fecha Entrega"
+                        android:textColor="@color/texto_oscuro"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/etFecha"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:background="@drawable/bg_input_crema"
+                        android:clickable="true"
+                        android:focusable="false"
+                        android:gravity="center"
+                        android:hint="DD/MM/AAAA" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="9. Hora Entrega"
+                        android:textColor="@color/texto_oscuro"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/etHora"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:background="@drawable/bg_input_crema"
+                        android:clickable="true"
+                        android:focusable="false"
+                        android:gravity="center"
+                        android:hint="HH:MM" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Campo 10: Cantidad y Total -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:text="10. Cantidad"
+                        android:textColor="@color/texto_oscuro"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/etCantidad"
+                        android:layout_width="120dp"
+                        android:layout_height="50dp"
+                        android:background="@drawable/bg_input_crema"
+                        android:gravity="center"
+                        android:inputType="number"
+                        android:text="1"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="end"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Total a Pagar"
+                        android:textColor="@color/texto_gris"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvTotal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$160.00"
+                        android:textColor="@color/rojo_pizza"
+                        android:textSize="26sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnGuardar"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_boton_pildora"
+                android:text="Registrar Pedido"
+                android:textAllCaps="false"
+                android:textColor="@color/blanco_tarjeta"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_crema"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <ImageView
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="24dp"
+        android:contentDescription="Logo Pizzeria"
+        android:src="@drawable/pizza_hero" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="PizzaGo"
+        android:textColor="@color/rojo_pizza"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="Pizza artesanal recién horneada"
+        android:textColor="@color/texto_gris"
+        android:textSize="15sp" />
+
+    <EditText
+        android:id="@+id/etUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_input_crema"
+        android:hint="Usuario o correo"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="18dp"
+        android:textColor="@color/texto_oscuro" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginBottom="28dp"
+        android:background="@drawable/bg_input_crema"
+        android:hint="Contraseña"
+        android:inputType="textPassword"
+        android:paddingHorizontal="18dp"
+        android:textColor="@color/texto_oscuro" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnIngresar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_boton_pildora"
+        android:text="Iniciar Sesión"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco_tarjeta"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+</LinearLayout>

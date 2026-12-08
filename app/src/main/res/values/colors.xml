@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rojo_pizza">#D92626</color>
+    <color name="rojo_oscuro">#B71C1C</color>
+    <color name="naranja_horno">#F26419</color>
+    <color name="fondo_crema">#FAF7F2</color>
+    <color name="blanco_tarjeta">#FFFFFF</color>
+    <color name="texto_oscuro">#1E1E1E</color>
+    <color name="texto_gris">#757575</color>
+    <color name="verde_promo">#1B4332</color>
+    <color name="borde_suave">#E5E0D8</color>
+</resources>

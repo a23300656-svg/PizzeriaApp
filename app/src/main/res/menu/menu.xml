@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Elementos de acción directos en la barra (always) -->
+    <item
+        android:id="@+id/op_eliminar"
+        android:icon="@drawable/baseline_delete_24"
+        android:title="Eliminar"
+        app:iconTint="@color/blanco_tarjeta"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/op_salir"
+        android:icon="@drawable/outline_account_circle_off_24"
+        android:title="Cerrar sesión"
+        app:iconTint="@color/blanco_tarjeta"
+        app:showAsAction="always" />
+
+
+    <item
+        android:id="@+id/op_registrar"
+        android:title="Registrar"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/op_ver"
+        android:title="Ver"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/op_modificar"
+        android:title="Modificar"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/op_creadores"
+        android:title="Creadores"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/op_contacto"
+        android:title="Contacto"
+        app:showAsAction="never" />
+
+</menu>

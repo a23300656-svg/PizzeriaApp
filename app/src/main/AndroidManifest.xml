@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="PizzaGo"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".iniciosesion"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".VerActivity" android:exported="false" />
+        <activity android:name=".modificar" android:exported="false" />
+        <activity android:name=".eliminar" android:exported="false" />
+        <activity android:name=".TarjetaActivity" android:exported="false" />
+        <activity android:name=".CreadoresActivity" android:exported="false" />
+        <activity android:name=".ContactoActivity" android:exported="false" />
+
+    </application>
+</manifest>

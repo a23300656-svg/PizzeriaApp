@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_crema"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_rojo"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Modificar Pedido"
+                android:textColor="@color/blanco_tarjeta"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvModIdPedido"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Pedido #--"
+                android:textColor="#FFD8D8"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Navegación Anterior y Siguiente (ListaCircular) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="16dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnAnteriorCircular"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_boton_pildora"
+                android:backgroundTint="@color/naranja_horno"
+                android:text="⬅ Anterior"
+                android:textAllCaps="false"
+                android:textColor="@color/blanco_tarjeta"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:contentDescription="Pizza"
+                android:src="@drawable/pizza_pepperoni" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSiguienteCircular"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_boton_pildora"
+                android:backgroundTint="@color/naranja_horno"
+                android:text="Siguiente ➡"
+                android:textAllCaps="false"
+                android:textColor="@color/blanco_tarjeta"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Formulario de edición de los 10 campos -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="Cliente"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etModCliente"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:inputType="textPersonName"
+                android:paddingHorizontal="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="Teléfono (10 dígitos)"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etModTelefono"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:inputType="phone"
+                android:maxLength="10"
+                android:paddingHorizontal="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="Dirección"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etModDireccion"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:inputType="textPostalAddress"
+                android:paddingHorizontal="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="Especialidad"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spModSabor"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:paddingHorizontal="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="Tipo de Masa"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spModMasa"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_input_crema"
+                android:paddingHorizontal="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Tamaño"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rgModTamano"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rbModChica"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_circulo_tamano"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="10&quot;\n$120"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/rbModMediana"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_circulo_tamano"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="12&quot;\n$160"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <RadioButton
+                    android:id="@+id/rbModFamiliar"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/bg_circulo_tamano"
+                    android:button="@null"
+                    android:gravity="center"
+                    android:text="14&quot;\n$210"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </RadioGroup>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="Ingredientes Extra / Notas"
+                android:textColor="@color/texto_oscuro"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etModExtras"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_crema"
+                android:paddingHorizontal="16dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etModFecha"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input_crema"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:gravity="center"
+                    android:hint="Fecha" />
+
+                <EditText
+                    android:id="@+id/etModHora"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input_crema"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:gravity="center"
+                    android:hint="Hora" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etModCantidad"
+                    android:layout_width="110dp"
+                    android:layout_height="50dp"
+                    android:background="@drawable/bg_input_crema"
+                    android:gravity="center"
+                    android:inputType="number"
+                    android:text="1"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/tvModTotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$160.00"
+                    android:textColor="@color/rojo_pizza"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnActualizarPedido"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_boton_pildora"
+                android:text="Guardar Cambios"
+                android:textAllCaps="false"
+                android:textColor="@color/blanco_tarjeta"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnRegresarMod"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input_crema"
+                android:text="Volver"
+                android:textAllCaps="false"
+                android:textColor="@color/texto_oscuro" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
